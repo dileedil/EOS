@@ -1,0 +1,27 @@
+Step Details,Expected Results,Actual Results,Pass / Fail / Not executed / Suspended
+Enter Userid & Password,Credential can be entered,As Expected,Pass
+Click Submit,Cutomer is logged in,As Expected,Pass
+test1,verification,As Expected,Pass
+test2,user validation,not expected,Fail
+test3,Age validation,not expected,Fail
+test4,phone no,getting more than expected,Fail
+test5,place,As Expected,pass
+test6,Father name,As Expected,Pass
+test7,aadhaar no,not expected,Fail
+test8,location,no result,Not Executed
+test9,account no,As Expected,Pass
+test10,ifsc,As Expected,Pass
+test11,ifsc verification,no result,Not Executed
+Enter Userid & Password,Credential can be entered,As Expected,Pass
+Click Submit,Cutomer is logged in,As Expected,Pass
+test1,verification,As Expected,Pass
+test2,user validation,not expected,Fail
+test3,Age validation,not expected,Fail
+test4,phone no,getting more than expected,Fail
+test5,place,As Expected,pass
+test6,Father name,As Expected,Pass
+test7,aadhaar no,not expected,Fail
+test8,location,no result,Not Executed
+test9,account no,As Expected,Pass
+test10,ifsc,As Expected,Pass
+test11,ifsc verification,no result,Not Executed
